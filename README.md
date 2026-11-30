@@ -12,10 +12,23 @@
 - **混合式美術管線**：固定事件底圖搭配關鍵事件動態算圖（Flux 模型），維持暗黑圖像小說視覺風格。
 
 ## 🚀 快速啟動（Google Colab）
-1. 在 Colab 左側「鑰匙 (Secrets)」新增 `GROQ_API_KEY`（或 `Groq`）並開啟筆記本存取權。
+1. 在 Colab 左側「鑰匙 (Secrets)」新增 `GROQ_API_KEY`（填入您的 Groq API Key）並開啟筆記本存取權。
 2. 執行以下指令載入並啟動：
-```bash
+```python
+import os
+from google.colab import userdata
+
+# 雙重相容讀取 Colab Secrets 中的 Groq 金鑰（支援 GROQ_API_KEY 或 Groq）
+for key_name in ["GROQ_API_KEY", "Groq"]:
+    try:
+        val = userdata.get(key_name)
+        if val:
+            os.environ["GROQ_API_KEY"] = val
+            break
+    except Exception:
+        pass
+
 !git clone [https://github.com/114207414-eng/snowpiercer-trpg.git](https://github.com/114207414-eng/snowpiercer-trpg.git)
 %cd snowpiercer-trpg
-!pip install -r requirements.txt
+!pip install -q -r requirements.txt
 !python app.py
