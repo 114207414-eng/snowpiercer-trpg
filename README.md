@@ -15,7 +15,7 @@
 1. 在 Colab 左側「鑰匙 (Secrets)」新增 `GROQ_API_KEY`（或 `Groq`）並開啟筆記本存取權。
 2. 執行以下指令載入並啟動：
 ```bash
-!git clone [https://github.com/你的帳號/snowpiercer-trpg.git](https://github.com/你的帳號/snowpiercer-trpg.git)
+!git clone [https://github.com/114207414-eng/snowpiercer-trpg.git](https://github.com/114207414-eng/snowpiercer-trpg.git)
 %cd snowpiercer-trpg
 !pip install -r requirements.txt
 !python app.py
