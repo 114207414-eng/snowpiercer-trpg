@@ -33,6 +33,7 @@
 ---
 
 ## 🚀 快速啟動（Google Colab）
+##此為初版，還在改良中，可能會出現token上限導致生成錯誤(修正調整中)
 1. 在 Colab 左側「鑰匙 (Secrets)」新增 `GROQ_API_KEY`（填入您的 Groq API Key）並開啟筆記本存取權。
 2. 執行以下指令載入並啟動：
 ```python
