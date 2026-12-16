@@ -80,4 +80,4 @@ for key_name in ["GROQ_API_KEY", "Groq"]:
 ---
 
 ## 🎬 專案 Demo 影片
-- **操作展示影片連結**：*（錄製完成後將 YouTube 不公開連結貼於此處）*
+- **操作展示影片連結**：*[https://www.youtube.com/watch?v=Jsrfcv5BtBE](url)（YouTube 請開啟字幕）*
